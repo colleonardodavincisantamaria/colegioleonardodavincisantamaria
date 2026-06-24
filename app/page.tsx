@@ -11,6 +11,7 @@ import {
   GraduationCap,
   Building2,
   Award,
+  Megaphone,
 } from "lucide-react";
 
 const quickLinks = [
@@ -170,6 +171,32 @@ export default function Home() {
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Cartelera ── */}
+      <section className="py-16 lg:py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-10 text-center">
+            <span className="inline-flex items-center gap-2 text-xs font-bold text-orange uppercase tracking-widest">
+              <Megaphone size={14} /> Cartelera
+            </span>
+            <h2 className="mt-3 text-2xl lg:text-3xl font-bold text-navy">Avisos del Mes</h2>
+            <p className="mt-2 text-slate-500">Información destacada para la comunidad davinciana</p>
+            <div className="mt-3 h-1 w-14 bg-orange rounded-full mx-auto" />
+          </div>
+          <div className="flex justify-center">
+            <div className="rounded-2xl overflow-hidden border border-slate-100 shadow-lg max-w-xl w-full">
+              <Image
+                src="/images/afiche-junio-julio-2026.jpeg"
+                alt="Afiche institucional — Junio y Julio 2026: Día del Padre, vacaciones e Independencia"
+                width={1131}
+                height={1600}
+                className="w-full h-auto"
+                sizes="(max-width: 640px) 100vw, 576px"
+              />
+            </div>
           </div>
         </div>
       </section>

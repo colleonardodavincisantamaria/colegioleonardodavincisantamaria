@@ -18,6 +18,11 @@ export default function ReglamentosPage() {
           />
           <div className="grid gap-4">
             <DocumentCard
+              title="Manual de Convivencia 2026 — 2027"
+              description="Documento que regula la convivencia escolar, deberes y derechos de la comunidad educativa."
+              href="/documentos/reglamentos/MANUAL DE CONVIVENCIA 2026-2027.pdf"
+            />
+            <DocumentCard
               title="Reglamento Interno de Trabajo"
               description="Normas que regulan las relaciones laborales dentro de la institución."
               href="/documentos/reglamentos/2. REGLAMENTO INTERNO DE TRABAJO.pdf"
@@ -27,13 +32,6 @@ export default function ReglamentosPage() {
               description="Estatutos que regulan la Asociación de Padres de Familia del Colegio LDV."
               href="/documentos/reglamentos/3.ESTATUTOS DE ASOCIAIÓN DE PADRES D EFAMILIA COLEGIO LDV.pdf"
             />
-          </div>
-          <div className="mt-8 bg-blue/5 border border-blue/15 rounded-2xl p-6">
-            <p className="text-sm text-navy font-semibold mb-1">Manual de Convivencia</p>
-            <p className="text-sm text-slate-500">
-              El Manual de Convivencia se encuentra en proceso de aprobación por el Consejo
-              Directivo. Estará disponible próximamente.
-            </p>
           </div>
         </div>
       </section>
