@@ -12,7 +12,9 @@ import {
   Building2,
   Award,
   Megaphone,
+  LogIn,
 } from "lucide-react";
+import { PLATAFORMA_URL } from "@/lib/links";
 
 const quickLinks = [
   {
@@ -91,6 +93,15 @@ export default function Home() {
                 Educación de calidad en Santa María, Boyacá.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
+                <a
+                  href={PLATAFORMA_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-white hover:bg-slate-100 text-navy font-semibold rounded-xl transition-colors shadow-lg"
+                >
+                  <LogIn size={16} aria-hidden="true" />
+                  Ingresar a la plataforma
+                </a>
                 <Link
                   href="/nosotros"
                   className="inline-flex items-center gap-2 px-6 py-3 bg-orange hover:bg-orange-light text-white font-semibold rounded-xl transition-colors shadow-lg shadow-orange/30"

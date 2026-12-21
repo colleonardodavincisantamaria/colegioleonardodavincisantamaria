@@ -3,7 +3,8 @@
 import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown, LogIn } from "lucide-react";
+import { PLATAFORMA_URL } from "@/lib/links";
 
 type NavItem = {
   label: string;
@@ -109,7 +110,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav */}
-          <div className="hidden lg:flex items-center gap-1">
+          <div className="hidden xl:flex items-center gap-1">
             {navItems.map((item) =>
               item.children ? (
                 <div
@@ -155,20 +156,32 @@ export default function Navbar() {
             )}
           </div>
 
-          {/* Mobile toggle */}
-          <button
-            className="lg:hidden p-2 rounded-lg text-navy hover:bg-slate-100 transition-colors"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Abrir menú"
-          >
-            {mobileOpen ? <X size={22} /> : <Menu size={22} />}
-          </button>
+          {/* Plataforma + mobile toggle */}
+          <div className="flex items-center gap-2 flex-shrink-0">
+            <a
+              href={PLATAFORMA_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ingresar a la plataforma Webcolegios (se abre en una pestaña nueva)"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold text-white bg-navy hover:bg-blue transition-colors"
+            >
+              <LogIn size={16} aria-hidden="true" />
+              Plataforma
+            </a>
+            <button
+              className="xl:hidden p-2 rounded-lg text-navy hover:bg-slate-100 transition-colors"
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label="Abrir menú"
+            >
+              {mobileOpen ? <X size={22} /> : <Menu size={22} />}
+            </button>
+          </div>
         </div>
       </nav>
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="lg:hidden bg-white border-t border-slate-100 max-h-[80vh] overflow-y-auto">
+        <div className="xl:hidden bg-white border-t border-slate-100 max-h-[80vh] overflow-y-auto">
           <div className="px-4 py-3 space-y-1">
             {navItems.map((item) => (
               <div key={item.label}>
