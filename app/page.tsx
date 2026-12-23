@@ -14,7 +14,11 @@ import {
   Megaphone,
   LogIn,
 } from "lucide-react";
-import { PLATAFORMA_URL } from "@/lib/links";
+import {
+  CIRCULAR_UTILES_2027_URL,
+  PLATAFORMA_URL,
+  UTILES_2027_PATH,
+} from "@/lib/links";
 
 const quickLinks = [
   {
@@ -72,7 +76,43 @@ export default function Home() {
     <>
       {/* ── Hero ── */}
       <section className="hero-gradient min-h-[92vh] flex items-center pt-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-16">
+          {/* Anuncio en primera plana */}
+          <div className="mb-10 lg:mb-14 rounded-2xl bg-white p-5 sm:p-6 shadow-xl border-l-4 border-orange flex flex-col lg:flex-row lg:items-center gap-4">
+            <div className="flex items-start gap-4 flex-1 min-w-0">
+              <div className="w-11 h-11 rounded-xl bg-orange/10 flex items-center justify-center flex-shrink-0">
+                <Megaphone size={22} className="text-orange" aria-hidden="true" />
+              </div>
+              <div>
+                <p className="text-xs font-bold text-orange uppercase tracking-widest">Anuncio</p>
+                <h2 className="mt-1 text-lg lg:text-xl font-bold text-navy leading-snug">
+                  Circular: listas de útiles y textos 2027
+                </h2>
+                <p className="mt-1 text-sm text-slate-500">
+                  3 % de descuento en el kit de textos pagando hasta el 31 de diciembre de 2026.
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-3 flex-shrink-0">
+              <Link
+                href={UTILES_2027_PATH}
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-orange hover:bg-orange-light text-white text-sm font-semibold rounded-xl transition-colors"
+              >
+                Ver listas 2027
+                <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+              <a
+                href={CIRCULAR_UTILES_2027_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 border border-navy/20 hover:bg-slate-100 text-navy text-sm font-semibold rounded-xl transition-colors"
+              >
+                <FileText size={16} aria-hidden="true" />
+                Descargar circular
+              </a>
+            </div>
+          </div>
+
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-orange/20 text-orange border border-orange/30 mb-6">
@@ -196,6 +236,18 @@ export default function Home() {
             <h2 className="mt-3 text-2xl lg:text-3xl font-bold text-navy">Avisos del Mes</h2>
             <p className="mt-2 text-slate-500">Información destacada para la comunidad davinciana</p>
             <div className="mt-3 h-1 w-14 bg-orange rounded-full mx-auto" />
+          </div>
+          <div className="max-w-xl mx-auto mb-6">
+            <Link
+              href={UTILES_2027_PATH}
+              className="card-hover group flex items-center gap-4 p-5 bg-orange/10 rounded-2xl border border-orange/30"
+            >
+              <FileText size={24} className="text-orange flex-shrink-0" aria-hidden="true" />
+              <span className="flex-1 font-semibold text-navy group-hover:text-blue transition-colors">
+                Circular: listas de útiles y textos 2027
+              </span>
+              <ArrowRight size={18} className="text-orange flex-shrink-0" aria-hidden="true" />
+            </Link>
           </div>
           <div className="flex justify-center">
             <div className="rounded-2xl overflow-hidden border border-slate-100 shadow-lg max-w-xl w-full">
