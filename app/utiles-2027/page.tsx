@@ -62,7 +62,7 @@ export default function Utiles2027Page() {
             />
           </div>
 
-          <div>
+          <div id="textos" className="scroll-mt-24">
             <Heading
               title="Listas por grado"
               subtitle="Descarga la lista de útiles y la lista de textos del grado de tu hijo/a."

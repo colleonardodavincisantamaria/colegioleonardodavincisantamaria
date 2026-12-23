@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { MapPin, Phone, Mail, Globe, Share2 } from "lucide-react";
+import { UTILES_2027_PATH } from "@/lib/links";
 
 export default function Footer() {
   return (
@@ -76,7 +77,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {[
                 { label: "Cronogramas", href: "/academico/cronogramas" },
-                { label: "Útiles Escolares", href: "/academico/utiles-escolares" },
+                { label: "Útiles Escolares", href: UTILES_2027_PATH },
                 { label: "Formatos", href: "/documentos/formatos" },
                 { label: "Circulares", href: "/documentos/circulares" },
                 { label: "Reglamentos", href: "/documentos/reglamentos" },

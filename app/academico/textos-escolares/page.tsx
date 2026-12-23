@@ -1,6 +1,7 @@
 import PageHero from "@/components/PageHero";
 import DocumentCard from "@/components/DocumentCard";
 import SectionHeader from "@/components/SectionHeader";
+import { UTILES_2027_PATH } from "@/lib/links";
 
 const textos = [
   { title: "Textos Preescolar", file: "TEXTOS-PREESCOLAR.pdf" },
@@ -15,7 +16,6 @@ const textos = [
   { title: "Textos Grado 9°", file: "TEXTOS-NOVENO-1.pdf" },
   { title: "Textos Grado 10°", file: "TEXTOS-DECIMO.pdf" },
   { title: "Textos Grado 11°", file: "TEXTOS-ONCE.pdf" },
-  { title: "Nivel de Inglés", file: "NIVEL-DE-INGLES.pdf" },
 ];
 
 export default function TextosEscolaresPage() {
@@ -41,6 +41,12 @@ export default function TextosEscolaresPage() {
                 href={`/documentos/textos/${encodeURIComponent(file)}`}
               />
             ))}
+            <DocumentCard
+              title="Nivel de Inglés"
+              description="Consulta los textos de inglés en las listas 2027."
+              href={UTILES_2027_PATH}
+              type="image"
+            />
           </div>
         </div>
       </section>

@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Menu, X, ChevronDown, LogIn } from "lucide-react";
-import { PLATAFORMA_URL } from "@/lib/links";
+import { PLATAFORMA_URL, TEXTOS_2027_PATH, UTILES_2027_PATH } from "@/lib/links";
 
 type NavItem = {
   label: string;
@@ -33,8 +33,8 @@ const navItems: NavItem[] = [
     label: "Académico",
     children: [
       { label: "Cronogramas", href: "/academico/cronogramas" },
-      { label: "Útiles Escolares", href: "/academico/utiles-escolares" },
-      { label: "Textos Escolares", href: "/academico/textos-escolares" },
+      { label: "Útiles Escolares", href: UTILES_2027_PATH },
+      { label: "Textos Escolares", href: TEXTOS_2027_PATH },
       { label: "Proyecto Pedagógico", href: "/academico/proyecto-pedagogico" },
     ],
   },

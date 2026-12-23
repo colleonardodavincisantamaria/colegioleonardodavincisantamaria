@@ -17,6 +17,7 @@ import {
 import {
   CIRCULAR_UTILES_2027_URL,
   PLATAFORMA_URL,
+  TEXTOS_2027_PATH,
   UTILES_2027_PATH,
 } from "@/lib/links";
 
@@ -32,14 +33,14 @@ const quickLinks = [
     icon: BookOpen,
     title: "Útiles Escolares",
     desc: "Listas por grado Preescolar a 11°",
-    href: "/academico/utiles-escolares",
+    href: UTILES_2027_PATH,
     color: "bg-navy/10 text-navy",
   },
   {
     icon: FileText,
     title: "Textos Escolares",
     desc: "Material bibliográfico requerido",
-    href: "/academico/textos-escolares",
+    href: TEXTOS_2027_PATH,
     color: "bg-sky/10 text-sky",
   },
   {
