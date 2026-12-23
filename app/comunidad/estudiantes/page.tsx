@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import { BookOpen, ExternalLink, Calendar, ArrowRight } from "lucide-react";
+import { UTILES_2027_PATH, TEXTOS_2027_PATH } from "@/lib/links";
 
 export default function EstudiantesPage() {
   return (
@@ -39,17 +40,17 @@ export default function EstudiantesPage() {
               <h2 className="font-bold text-navy text-lg mb-2">Útiles y Textos</h2>
               <p className="text-sm text-slate-500 leading-relaxed mb-5">
                 Consulta las listas de útiles y textos escolares requeridos para tu grado durante
-                el año 2026.
+                el año 2027.
               </p>
               <div className="flex flex-col gap-2">
                 <Link
-                  href="/academico/utiles-escolares"
+                  href={UTILES_2027_PATH}
                   className="inline-flex items-center gap-2 text-sm font-semibold text-blue hover:text-navy transition-colors"
                 >
                   Ver útiles escolares <ArrowRight size={14} />
                 </Link>
                 <Link
-                  href="/academico/textos-escolares"
+                  href={TEXTOS_2027_PATH}
                   className="inline-flex items-center gap-2 text-sm font-semibold text-blue hover:text-navy transition-colors"
                 >
                   Ver textos escolares <ArrowRight size={14} />
